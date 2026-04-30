@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Instalasi - Admin Panel Mata Mata Prabowo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-yellow-400 rounded-lg flex items-center justify-center font-bold text-black">
+                    C
+                </div>
+                <span class="text-white font-bold text-lg">Mata Mata Prabowo</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="text-white text-sm">Admin Name</span>
+                <button class="bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex min-h-screen">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-white border-r border-gray-200 p-6">
+            <ul class="space-y-3">
+                <li>
+                    <a href="index.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        📊 Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="produk.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        📦 Produk
+                    </a>
+                </li>
+                <li>
+                    <a href="kategori.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        🏷️ Kategori
+                    </a>
+                </li>
+                <li>
+                    <a href="pesanan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        🛒 Pesanan
+                    </a>
+                </li>
+                <li>
+                    <a href="instalasi.html" class="text-yellow-400 font-semibold">
+                        🔧 Instalasi
+                    </a>
+                </li>
+                <li>
+                    <a href="layanan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⚙️ Layanan
+                    </a>
+                </li>
+                <li>
+                    <a href="pesan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        💬 Pesan
+                    </a>
+                </li>
+                <li>
+                    <a href="testimonial.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⭐ Testimonial
+                    </a>
+                </li>
+                <li>
+                    <a href="laporan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        📈 Laporan
+                    </a>
+                </li>
+                <li>
+                    <a href="pengaturan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⚙️ Pengaturan
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-8">
+            <!-- Header -->
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">Manajemen Instalasi</h1>
+                    <p class="text-gray-600 mt-1">Kelola permintaan dan jadwal instalasi CCTV</p>
+                </div>
+                <button class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                    + Tambah Instalasi
+                </button>
+            </div>
+
+            <!-- Filter & Search -->
+            <div class="bg-white rounded-lg shadow-md p-4 mb-6">
+                <div class="grid grid-cols-4 gap-4">
+                    <input type="text" placeholder="Cari nama klien..." class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                    <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        <option>Semua Status</option>
+                        <option>Menunggu Konfirmasi</option>
+                        <option>Terjadwal</option>
+                        <option>Sedang Proses</option>
+                        <option>Selesai</option>
+                    </select>
+                    <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        <option>Semua Prioritas</option>
+                        <option>Normal</option>
+                        <option>Tinggi</option>
+                        <option>Urgent</option>
+                    </select>
+                    <button class="bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                        🔍 Cari
+                    </button>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <table class="w-full">
+                    <thead class="bg-gray-100 border-b border-gray-200">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Nama Klien</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Lokasi</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Tanggal</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Teknisi</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Status</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <!-- Row 1 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4">Budi Santoso</td>
+                            <td class="px-6 py-4">Jakarta Selatan</td>
+                            <td class="px-6 py-4">12 Mei 2024</td>
+                            <td class="px-6 py-4">Rudi</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                    Terjadwal
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-2">
+                                <button class="text-yellow-400 hover:text-yellow-600 font-semibold transition">
+                                    ✏️ Edit
+                                </button>
+                                <button class="text-red-500 hover:text-red-700 font-semibold transition">
+                                    🗑️ Hapus
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 2 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4">Siti Nurhaliza</td>
+                            <td class="px-6 py-4">Bandung</td>
+                            <td class="px-6 py-4">14 Mei 2024</td>
+                            <td class="px-6 py-4">Adi</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                    Sedang Proses
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-2">
+                                <button class="text-yellow-400 hover:text-yellow-600 font-semibold transition">
+                                    ✏️ Edit
+                                </button>
+                                <button class="text-red-500 hover:text-red-700 font-semibold transition">
+                                    🗑️ Hapus
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 3 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4">PT Maju Jaya</td>
+                            <td class="px-6 py-4">Tangerang</td>
+                            <td class="px-6 py-4">10 Mei 2024</td>
+                            <td class="px-6 py-4">Rudi</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                    Selesai
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-2">
+                                <button class="text-yellow-400 hover:text-yellow-600 font-semibold transition">
+                                    ✏️ Edit
+                                </button>
+                                <button class="text-red-500 hover:text-red-700 font-semibold transition">
+                                    🗑️ Hapus
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 4 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4">Ahmad Rizki</td>
+                            <td class="px-6 py-4">Bekasi</td>
+                            <td class="px-6 py-4">16 Mei 2024</td>
+                            <td class="px-6 py-4">Adi</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                    Menunggu Konfirmasi
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-2">
+                                <button class="text-yellow-400 hover:text-yellow-600 font-semibold transition">
+                                    ✏️ Edit
+                                </button>
+                                <button class="text-red-500 hover:text-red-700 font-semibold transition">
+                                    🗑️ Hapus
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex items-center justify-between mt-6">
+                <p class="text-sm text-gray-600">Menampilkan 1-4 dari 12 data</p>
+                <div class="flex gap-2">
+                    <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition">
+                        ← Sebelumnya
+                    </button>
+                    <button class="px-3 py-2 bg-yellow-400 text-black rounded-lg font-semibold">1</button>
+                    <button class="px-3 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition">2</button>
+                    <button class="px-3 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition">3</button>
+                    <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition">
+                        Selanjutnya →
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

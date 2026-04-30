@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Layanan instalasi CCTV profesional, survey lokasi gratis, dan maintenance berkala. Tim teknisi berpengalaman siap membantu keamanan Anda.">
+    <meta name="keywords" content="instalasi CCTV, pasang CCTV, service CCTV, maintenance CCTV, survey lokasi">
+    <title>Layanan - Mata Mata Prabowo</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FBBF24',
+                        'primary-dark': '#D97706',
+                        'primary-light': '#FDE68A',
+                        dark: '#1F2937',
+                        'dark-light': '#374151',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(251, 191, 36, 0.4);
+        }
+        .floating-wa {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-white text-dark font-poppins">
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md transition-all duration-300">
+        <nav class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xl lg:text-2xl font-bold text-dark">CCTV<span class="text-primary">Pro</span></span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-dark-light hover:text-primary font-medium transition-colors">Beranda</a>
+                    <a href="produk.html" class="text-dark-light hover:text-primary font-medium transition-colors">Produk</a>
+                    <a href="layanan.html" class="text-dark hover:text-primary font-medium transition-colors">Layanan</a>
+                    <a href="tentang.html" class="text-dark-light hover:text-primary font-medium transition-colors">Tentang Kami</a>
+                    <a href="kontak.html" class="text-dark-light hover:text-primary font-medium transition-colors">Kontak</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="https://wa.me/6281234567890" target="_blank" class="bg-primary hover:bg-primary-dark text-dark font-semibold px-6 py-3 rounded-lg btn-hover transition-all duration-300 inline-flex items-center space-x-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        <span>Hubungi Kami</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 text-dark hover:text-primary">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="lg:hidden hidden pb-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="index.html" class="text-dark-light hover:text-primary font-medium py-2 border-b border-gray-100">Beranda</a>
+                    <a href="produk.html" class="text-dark-light hover:text-primary font-medium py-2 border-b border-gray-100">Produk</a>
+                    <a href="layanan.html" class="text-dark hover:text-primary font-medium py-2 border-b border-gray-100">Layanan</a>
+                    <a href="tentang.html" class="text-dark-light hover:text-primary font-medium py-2 border-b border-gray-100">Tentang Kami</a>
+                    <a href="kontak.html" class="text-dark-light hover:text-primary font-medium py-2 border-b border-gray-100">Kontak</a>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="bg-primary hover:bg-primary-dark text-dark font-semibold px-6 py-3 rounded-lg text-center mt-2">
+                        Hubungi WhatsApp
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- ==================== PAGE HEADER ==================== -->
+        <section class="bg-dark pt-32 pb-16">
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="text-center">
+                    <h1 class="text-3xl lg:text-5xl font-bold text-white mb-4">
+                        Layanan <span class="text-primary">Kami</span>
+                    </h1>
+                    <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                        Solusi lengkap untuk kebutuhan keamanan CCTV Anda dari instalasi hingga maintenance
+                    </p>
+                    <!-- Breadcrumb -->
+                    <nav class="flex justify-center mt-6" aria-label="Breadcrumb">
+                        <ol class="flex items-center space-x-2 text-sm">
+                            <li><a href="index.html" class="text-gray-400 hover:text-primary">Beranda</a></li>
+                            <li><span class="text-gray-500">/</span></li>
+                            <li><span class="text-primary">Layanan</span></li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SERVICES SECTION ==================== -->
+        <section class="py-20 lg:py-28">
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <!-- Service 1: Instalasi CCTV -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 card-hover border border-gray-100">
+                        <div class="h-56 bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center">
+                            <svg class="w-24 h-24 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-dark mb-4">Instalasi CCTV</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Layanan instalasi CCTV profesional untuk rumah, kantor, toko, gudang, dan area komersial lainnya. 
+                                Tim teknisi berpengalaman kami memastikan pemasangan yang rapi dan optimal.
+                            </p>
+                            <ul class="space-y-3 mb-6">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Pemasangan kamera dan DVR/NVR</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Setting remote view (HP & PC)</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Penarikan kabel rapi dan tersembunyi</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Training penggunaan sistem</span>
+                                </li>
+                            </ul>
+                            <a href="https://wa.me/6281234567890?text=Halo, saya ingin konsultasi tentang instalasi CCTV" target="_blank" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-dark text-dark font-semibold px-6 py-3 rounded-lg transition-colors">
+                                <span>Konsultasi Gratis</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Survey Lokasi -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 card-hover border border-gray-100">
+                        <div class="h-56 bg-gradient-to-br from-dark to-dark-light flex items-center justify-center">
+                            <svg class="w-24 h-24 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-dark mb-4">Survey Lokasi</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Survey lokasi gratis untuk menentukan titik pemasangan yang optimal. 
+                                Kami akan menganalisis kebutuhan dan memberikan rekomendasi terbaik untuk keamanan Anda.
+                            </p>
+                            <ul class="space-y-3 mb-6">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Analisis titik blind spot</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Rekomendasi jumlah kamera</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Estimasi biaya transparan</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Konsultasi tanpa biaya</span>
+                                </li>
+                            </ul>
+                            <a href="https://wa.me/6281234567890?text=Halo, saya ingin jadwalkan survey lokasi untuk pemasangan CCTV" target="_blank" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-dark text-dark font-semibold px-6 py-3 rounded-lg transition-colors">
+                                <span>Jadwalkan Survey</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Maintenance -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 card-hover border border-gray-100">
+                        <div class="h-56 bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center">
+                            <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-dark mb-4">Maintenance</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Layanan perawatan berkala untuk memastikan sistem CCTV Anda selalu berfungsi optimal. 
+                                Termasuk perbaikan dan penggantian komponen yang rusak.
+                            </p>
+                            <ul class="space-y-3 mb-6">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Pembersihan lensa kamera</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Pengecekan kabel dan koneksi</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Update firmware DVR/NVR</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    <span class="text-gray-600">Backup dan recovery data</span>
+                                </li>
+                            </ul>
+                            <a href="https://wa.me/6281234567890?text=Halo, saya ingin layanan maintenance CCTV" target="_blank" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-dark text-dark font-semibold px-6 py-3 rounded-lg transition-colors">
+                                <span>Hubungi Kami</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROCESS SECTION ==================== -->
+        <section class="py-20 lg:py-28 bg-gray-50">
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block bg-primary/20 text-primary-dark px-4 py-2 rounded-full text-sm font-medium mb-4">
+                        Proses Kerja
+                    </span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                        Bagaimana Kami <span class="text-primary">Bekerja</span>
+                    </h2>
+                    <p class="text-gray-600 text-lg">
+                        Proses yang mudah dan transparan dari awal hingga akhir
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="text-center relative">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-3xl font-bold text-dark">1</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Konsultasi</h3>
+                        <p class="text-gray-600">Hubungi kami untuk konsultasi gratis mengenai kebutuhan CCTV Anda</p>
+                        <!-- Connector Line -->
+                        <div class="hidden lg:block absolute top-10 left-[60%] w-full h-0.5 bg-gray-200"></div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="text-center relative">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-3xl font-bold text-dark">2</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Survey Lokasi</h3>
+                        <p class="text-gray-600">Tim kami akan datang untuk survey dan memberikan rekomendasi terbaik</p>
+                        <!-- Connector Line -->
+                        <div class="hidden lg:block absolute top-10 left-[60%] w-full h-0.5 bg-gray-200"></div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="text-center relative">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-3xl font-bold text-dark">3</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Instalasi</h3>
+                        <p class="text-gray-600">Pemasangan dilakukan oleh teknisi profesional dengan rapi dan cepat</p>
+                        <!-- Connector Line -->
+                        <div class="hidden lg:block absolute top-10 left-[60%] w-full h-0.5 bg-gray-200"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="text-3xl font-bold text-dark">4</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark mb-3">Support</h3>
+                        <p class="text-gray-600">Layanan after-sales dan garansi untuk memastikan kepuasan Anda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PRICING SECTION ==================== -->
+        <section class="py-20 lg:py-28">
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block bg-primary/20 text-primary-dark px-4 py-2 rounded-full text-sm font-medium mb-4">
+                        Paket Layanan
+                    </span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                        Pilih Paket <span class="text-primary">Sesuai Kebutuhan</span>
+                    </h2>
+                    <p class="text-gray-600 text-lg">
+                        Harga transparan tanpa biaya tersembunyi
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <!-- Basic Package -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300">
+                        <h3 class="text-xl font-bold text-dark mb-2">Paket Basic</h3>
+                        <p class="text-gray-500 text-sm mb-6">Cocok untuk rumah kecil</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-dark">Rp 2.5jt</span>
+                            <span class="text-gray-500">/paket</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">4 Kamera 2MP</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">DVR 4 Channel</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">HDD 500GB</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Instalasi Gratis</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Garansi 1 Tahun</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Paket Basic CCTV" target="_blank" class="block w-full text-center bg-dark hover:bg-dark-light text-white font-semibold py-3 rounded-lg transition-colors">
+                            Pilih Paket
+                        </a>
+                    </div>
+
+                    <!-- Standard Package (Popular) -->
+                    <div class="bg-dark rounded-2xl p-8 shadow-xl relative transform lg:-translate-y-4">
+                        <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-dark text-sm font-semibold px-4 py-1 rounded-full">
+                            Paling Populer
+                        </span>
+                        <h3 class="text-xl font-bold text-white mb-2">Paket Standard</h3>
+                        <p class="text-gray-400 text-sm mb-6">Cocok untuk rumah & toko</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-primary">Rp 4.2jt</span>
+                            <span class="text-gray-400">/paket</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">8 Kamera 2MP</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">DVR 8 Channel</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">HDD 1TB</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Instalasi Gratis</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Garansi 2 Tahun</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-300">Remote Viewing</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Paket Standard CCTV" target="_blank" class="block w-full text-center bg-primary hover:bg-primary-dark text-dark font-semibold py-3 rounded-lg transition-colors">
+                            Pilih Paket
+                        </a>
+                    </div>
+
+                    <!-- Premium Package -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300">
+                        <h3 class="text-xl font-bold text-dark mb-2">Paket Premium</h3>
+                        <p class="text-gray-500 text-sm mb-6">Cocok untuk bisnis & gudang</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-dark">Rp 8.5jt</span>
+                            <span class="text-gray-500">/paket</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">16 Kamera 4MP</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">NVR 16 Channel</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">HDD 2TB</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Instalasi Gratis</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Garansi 3 Tahun</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Maintenance 1 Tahun</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Paket Premium CCTV" target="_blank" class="block w-full text-center bg-dark hover:bg-dark-light text-white font-semibold py-3 rounded-lg transition-colors">
+                            Pilih Paket
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CTA SECTION ==================== -->
+        <section class="py-20 lg:py-28 bg-primary">
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                        Butuh Paket Custom?
+                    </h2>
+                    <p class="text-dark-light text-lg mb-8">
+                        Hubungi kami untuk mendapatkan penawaran khusus sesuai kebutuhan Anda
+                    </p>
+                    <a href="https://wa.me/6281234567890?text=Halo, saya ingin konsultasi paket CCTV custom" target="_blank" class="inline-flex items-center space-x-2 bg-dark hover:bg-dark-light text-white font-semibold px-8 py-4 rounded-lg transition-all duration-300">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        <span>Konsultasi Sekarang</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark pt-16 pb-8">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <a href="index.html" class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold text-white">CCTV<span class="text-primary">Pro</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-6">
+                        Solusi keamanan terpercaya untuk rumah dan bisnis Anda.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Menu Cepat</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition-colors">Beranda</a></li>
+                        <li><a href="produk.html" class="text-gray-400 hover:text-primary transition-colors">Produk</a></li>
+                        <li><a href="layanan.html" class="text-gray-400 hover:text-primary transition-colors">Layanan</a></li>
+                        <li><a href="tentang.html" class="text-gray-400 hover:text-primary transition-colors">Tentang Kami</a></li>
+                        <li><a href="kontak.html" class="text-gray-400 hover:text-primary transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Layanan</h4>
+                    <ul class="space-y-3">
+                        <li><a href="layanan.html" class="text-gray-400 hover:text-primary transition-colors">Instalasi CCTV</a></li>
+                        <li><a href="layanan.html" class="text-gray-400 hover:text-primary transition-colors">Survey Lokasi</a></li>
+                        <li><a href="layanan.html" class="text-gray-400 hover:text-primary transition-colors">Maintenance</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Hubungi Kami</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-primary mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span class="text-gray-400">0812-3456-7890</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-primary mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span class="text-gray-400">info@cctvpro.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-700 pt-8">
+                <p class="text-gray-400 text-sm text-center">
+                    &copy; 2024 Mata Mata Prabowo. Semua hak dilindungi.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/6281234567890" target="_blank" class="floating-wa fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg transition-colors">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

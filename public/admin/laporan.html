@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan & Analitik - Admin Panel Mata Mata Prabowo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        .chart-bar {
+            display: flex;
+            align-items: flex-end;
+            height: 200px;
+            gap: 8px;
+        }
+        .bar {
+            flex: 1;
+            background: linear-gradient(to top, #FBBF24, #FCD34D);
+            border-radius: 4px;
+            position: relative;
+            min-height: 20px;
+        }
+        .bar-label {
+            position: absolute;
+            bottom: -25px;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-black sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-yellow-400 rounded-lg flex items-center justify-center font-bold text-black">
+                    C
+                </div>
+                <span class="text-white font-bold text-lg">Mata Mata Prabowo</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="text-white text-sm">Admin Name</span>
+                <button class="bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex min-h-screen">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-white border-r border-gray-200 p-6">
+            <ul class="space-y-3">
+                <li>
+                    <a href="index.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        📊 Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="produk.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        📦 Produk
+                    </a>
+                </li>
+                <li>
+                    <a href="kategori.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        🏷️ Kategori
+                    </a>
+                </li>
+                <li>
+                    <a href="pesanan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        🛒 Pesanan
+                    </a>
+                </li>
+                <li>
+                    <a href="instalasi.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        🔧 Instalasi
+                    </a>
+                </li>
+                <li>
+                    <a href="layanan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⚙️ Layanan
+                    </a>
+                </li>
+                <li>
+                    <a href="pesan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        💬 Pesan
+                    </a>
+                </li>
+                <li>
+                    <a href="testimonial.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⭐ Testimonial
+                    </a>
+                </li>
+                <li>
+                    <a href="laporan.html" class="text-yellow-400 font-semibold">
+                        📈 Laporan
+                    </a>
+                </li>
+                <li>
+                    <a href="pengaturan.html" class="text-gray-600 hover:text-yellow-400 font-semibold transition">
+                        ⚙️ Pengaturan
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-8">
+            <!-- Header -->
+            <div class="mb-8">
+                <h1 class="text-3xl font-bold text-gray-900">Laporan & Analitik</h1>
+                <p class="text-gray-600 mt-1">Data penjualan, pesanan, dan performa bisnis</p>
+            </div>
+
+            <!-- Filter -->
+            <div class="bg-white rounded-lg shadow-md p-4 mb-6 flex gap-4 items-center">
+                <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                    <option>Bulan Ini</option>
+                    <option>3 Bulan Terakhir</option>
+                    <option>6 Bulan Terakhir</option>
+                    <option>Tahun Ini</option>
+                </select>
+                <button class="bg-yellow-400 text-black px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                    📥 Export PDF
+                </button>
+                <button class="bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition">
+                    📊 Export Excel
+                </button>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow-md p-6 border-t-4 border-yellow-400">
+                    <p class="text-gray-600 text-sm mb-2">Total Penjualan</p>
+                    <h3 class="text-2xl font-bold text-gray-900">Rp 125.500.000</h3>
+                    <p class="text-green-600 text-sm mt-2">📈 +15% dari bulan lalu</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 border-t-4 border-yellow-400">
+                    <p class="text-gray-600 text-sm mb-2">Total Pesanan</p>
+                    <h3 class="text-2xl font-bold text-gray-900">48</h3>
+                    <p class="text-green-600 text-sm mt-2">📈 +8% dari bulan lalu</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 border-t-4 border-yellow-400">
+                    <p class="text-gray-600 text-sm mb-2">Produk Terjual</p>
+                    <h3 class="text-2xl font-bold text-gray-900">156</h3>
+                    <p class="text-green-600 text-sm mt-2">📈 +12% dari bulan lalu</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 border-t-4 border-yellow-400">
+                    <p class="text-gray-600 text-sm mb-2">Kepuasan Pelanggan</p>
+                    <h3 class="text-2xl font-bold text-gray-900">4.8/5.0</h3>
+                    <p class="text-green-600 text-sm mt-2">⭐ Dari 42 review</p>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                <!-- Penjualan Per Bulan -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Penjualan Per Bulan</h3>
+                    <div class="chart-bar">
+                        <div class="bar" style="height: 40%;">
+                            <span class="bar-value">15.2M</span>
+                            <span class="bar-label">Jan</span>
+                        </div>
+                        <div class="bar" style="height: 55%;">
+                            <span class="bar-value">22.3M</span>
+                            <span class="bar-label">Feb</span>
+                        </div>
+                        <div class="bar" style="height: 72%;">
+                            <span class="bar-value">29.1M</span>
+                            <span class="bar-label">Mar</span>
+                        </div>
+                        <div class="bar" style="height: 68%;">
+                            <span class="bar-value">27.8M</span>
+                            <span class="bar-label">Apr</span>
+                        </div>
+                        <div class="bar" style="height: 85%;">
+                            <span class="bar-value">34.5M</span>
+                            <span class="bar-label">Mei</span>
+                        </div>
+                        <div class="bar" style="height: 100%;">
+                            <span class="bar-value">40.7M</span>
+                            <span class="bar-label">Jun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Produk -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Produk Terlaris</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center justify-between pb-3 border-b border-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-900">CCTV Dome 2MP HD</p>
+                                <p class="text-sm text-gray-600">42 terjual</p>
+                            </div>
+                            <div class="w-24 bg-gray-200 rounded-full h-2">
+                                <div class="bg-yellow-400 h-2 rounded-full" style="width: 100%;"></div>
+                            </div>
+                        </li>
+                        <li class="flex items-center justify-between pb-3 border-b border-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-900">DVR 8 Channel</p>
+                                <p class="text-sm text-gray-600">38 terjual</p>
+                            </div>
+                            <div class="w-24 bg-gray-200 rounded-full h-2">
+                                <div class="bg-yellow-400 h-2 rounded-full" style="width: 90%;"></div>
+                            </div>
+                        </li>
+                        <li class="flex items-center justify-between pb-3 border-b border-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-900">CCTV Bullet 4MP</p>
+                                <p class="text-sm text-gray-600">35 terjual</p>
+                            </div>
+                            <div class="w-24 bg-gray-200 rounded-full h-2">
+                                <div class="bg-yellow-400 h-2 rounded-full" style="width: 83%;"></div>
+                            </div>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <div>
+                                <p class="font-semibold text-gray-900">NVR 16 Channel</p>
+                                <p class="text-sm text-gray-600">28 terjual</p>
+                            </div>
+                            <div class="w-24 bg-gray-200 rounded-full h-2">
+                                <div class="bg-yellow-400 h-2 rounded-full" style="width: 67%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Status Pesanan -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-lg font-bold text-gray-900 mb-4">Status Pesanan</h3>
+                <div class="grid grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="w-20 h-20 rounded-full bg-gradient-to-r from-yellow-300 to-yellow-500 mx-auto flex items-center justify-center text-white font-bold text-2xl">
+                            12
+                        </div>
+                        <p class="text-gray-600 mt-2 font-semibold">Menunggu Pembayaran</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 rounded-full bg-gradient-to-r from-blue-300 to-blue-500 mx-auto flex items-center justify-center text-white font-bold text-2xl">
+                            18
+                        </div>
+                        <p class="text-gray-600 mt-2 font-semibold">Sedang Diproses</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 rounded-full bg-gradient-to-r from-purple-300 to-purple-500 mx-auto flex items-center justify-center text-white font-bold text-2xl">
+                            10
+                        </div>
+                        <p class="text-gray-600 mt-2 font-semibold">Dalam Pengiriman</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 rounded-full bg-gradient-to-r from-green-300 to-green-500 mx-auto flex items-center justify-center text-white font-bold text-2xl">
+                            8
+                        </div>
+                        <p class="text-gray-600 mt-2 font-semibold">Selesai</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
